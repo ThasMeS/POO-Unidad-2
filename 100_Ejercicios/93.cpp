@@ -1,0 +1,17 @@
+//93. Intercambio con punteros
+#include<iostream>
+using namespace std;
+void intercambiar(int *a,int *b)
+{
+    int aux=*a;
+    *a=*b;
+    *b=aux;
+}
+int main()
+{
+    int a,b;
+    cout<<"Ingrese dos numeros: "; cin>>a>>b;
+    intercambiar(&a,&b);
+    cout<<"A: "<<a<<endl<<"B: "<<b<<endl;
+    return 0;
+}
